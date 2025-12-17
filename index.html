@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <title>Créer un compte — Exemple</title>
+  <link rel="style sheet" href="style.css">
+</head>
+<body>
+  <main>
+    <section aria-label="Formulaire création de compte">
+      <h1>Créer un compte. Nouveau chez Amazon ?</h1>
+      <p>Remplissez les informations ci-dessous pour créer votre compte.</p>
+
+      <form id="signupForm" autocomplete="on" novalidate>
+        <div>
+          <label for="fullname">Prénom Nom</label><br>
+          <input id="fullname" name="fullname" type="text" placeholder="Prénom Nom" required aria-required="true">
+        </div>
+
+        <div>
+          <label for="phone">Numéro de téléphone portable ou adresse e-mail</label><br>
+          <input id="phone" name="phone" type="text" placeholder="Numéro de téléphone ou adresse e-mail" required aria-required="true">
+        </div>
+
+        <div>
+          <label for="password">Créer un mot de passe</label><br>
+          <input id="password" name="password" type="password" placeholder="Créer un mot de passe" required aria-required="true" minlength="6">
+        </div>
+
+        <div>
+          <input id="showPass" type="checkbox" aria-controls="password">
+          <label for="showPass">Afficher le mot de passe</label>
+        </div>
+
+        <div>
+          <button type="submit">Continuer</button>
+        </div>
+
+        <p>
+          En créant un compte, vous acceptez les
+          <a href="#">Conditions générales de vente</a>.
+          Veuillez consulter notre <a href="#">Notice Protection de vos Informations Personnelles</a> et notre <a href="#">Notice Cookies</a>.
+        </p>
+      </form>
+    </section>
+  </main>
+</body>
+</html>
